@@ -58,9 +58,9 @@ def infer_observations(
     similarity_graph = mutual_topk(scores, grouping["max_devices_per_group"], grouping["min_directional_similarity"])
     groups = clique_constellations(similarity_graph, all_devices, grouping["max_devices_per_group"])
     pearson = pearson_similarity(pose_rssi, config["rssi"]["min_shared_poses"])
-    # The specified comparator uses mutual top-1 even when the graph uses K > 2.
-    baseline_graph = mutual_topk(pearson, 2, 0.0)
-    baseline_groups = clique_constellations(baseline_graph, all_devices, 2)
+    pearson_max_devices = grouping.get("pearson_max_devices_per_group", 2)
+    baseline_graph = mutual_topk(pearson, pearson_max_devices, 0.0)
+    baseline_groups = clique_constellations(baseline_graph, all_devices, pearson_max_devices)
     eligible_count = sum(item["eligible"] for item in quality["per_device"].values())
     if eligible_count < 2:
         quality["warnings"].append("Fewer than two eligible transmitters: insufficient evidence to evaluate colocation grouping")
@@ -74,7 +74,7 @@ def infer_observations(
         "quality": quality,
         "rwr_diagnostics": graph.graph.get("rwr", {}),
         "grouping": dict(similarity_graph.graph),
-        "baseline": {"method": "pearson", "max_devices_per_group": 2, "groups": baseline_groups},
+        "baseline": {"method": "pearson", "max_devices_per_group": pearson_max_devices, "groups": baseline_groups},
     }
     return InferenceResult(
         trial_id=trial_id, devices=all_devices, groups=groups, baseline_groups=baseline_groups,

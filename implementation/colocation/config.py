@@ -32,6 +32,7 @@ def validate_config(config: dict, *, synthetic: bool = False) -> dict:
             raise ValueError("tolerance must be positive")
         integer(rwr["max_iterations"], "max_iterations", 1)
         integer(grouping["max_devices_per_group"], "max_devices_per_group", 2)
+        integer(grouping.get("pearson_max_devices_per_group", 2), "pearson_max_devices_per_group", 2)
         finite(grouping["min_directional_similarity"], "min_directional_similarity")
         if not 0 <= grouping["min_directional_similarity"] <= 1:
             raise ValueError("min_directional_similarity must be between 0 and 1")
