@@ -1,0 +1,49 @@
+{
+  "methods": {
+    "direct": {
+      "assessed": 5,
+      "excluded": [
+        "ISA_PH",
+        "JAKE_PH"
+      ],
+      "fraction_assessed": 0.7142857142857143,
+      "metrics": {
+        "count_absolute_error": 0,
+        "device_count": 5,
+        "empty_pair_convention": "precision=1 only if both pair sets empty; recall=1 if truth pairs empty",
+        "false_negative_pairs": 0,
+        "false_positive_pairs": 0,
+        "pairwise_f1": 1.0,
+        "pairwise_precision": 1.0,
+        "pairwise_recall": 1.0,
+        "predicted_group_count": 3,
+        "true_group_count": 3,
+        "true_positive_pairs": 2
+      },
+      "total": 7
+    },
+    "rwr": {
+      "assessed": 5,
+      "excluded": [
+        "ISA_PH",
+        "JAKE_PH"
+      ],
+      "fraction_assessed": 0.7142857142857143,
+      "metrics": {
+        "count_absolute_error": 0,
+        "device_count": 5,
+        "empty_pair_convention": "precision=1 only if both pair sets empty; recall=1 if truth pairs empty",
+        "false_negative_pairs": 1,
+        "false_positive_pairs": 1,
+        "pairwise_f1": 0.5,
+        "pairwise_precision": 0.5,
+        "pairwise_recall": 0.5,
+        "predicted_group_count": 3,
+        "true_group_count": 3,
+        "true_positive_pairs": 1
+      },
+      "total": 7
+    }
+  },
+  "trial_id": "u_patrol04_dec11_20261211-174423"
+}

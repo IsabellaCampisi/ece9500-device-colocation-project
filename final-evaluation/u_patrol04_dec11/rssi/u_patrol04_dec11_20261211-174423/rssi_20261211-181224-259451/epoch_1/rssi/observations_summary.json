@@ -1,0 +1,147 @@
+{
+  "baseline": {
+    "groups": [
+      [
+        "DAN_LAP",
+        "DAN_PH"
+      ],
+      [
+        "ISA_LAP"
+      ],
+      [
+        "ISA_PH"
+      ],
+      [
+        "JAKE_IPD",
+        "JAKE_LAP"
+      ],
+      [
+        "JAKE_PH"
+      ]
+    ],
+    "max_devices_per_group": 2,
+    "method": "pearson"
+  },
+  "device_count": 7,
+  "eligible_device_count": 5,
+  "grouping": {
+    "candidate_clique_count": 4,
+    "candidate_lists": {
+      "DAN_LAP": [
+        "DAN_PH",
+        "JAKE_LAP"
+      ],
+      "DAN_PH": [
+        "DAN_LAP",
+        "JAKE_LAP"
+      ],
+      "ISA_LAP": [
+        "JAKE_IPD",
+        "JAKE_LAP"
+      ],
+      "JAKE_IPD": [
+        "JAKE_LAP",
+        "ISA_LAP"
+      ],
+      "JAKE_LAP": [
+        "JAKE_IPD",
+        "DAN_LAP"
+      ]
+    },
+    "max_devices_per_group": 3,
+    "min_directional_similarity": 0.0,
+    "overlap_conflict_count": 2,
+    "overlap_policy": "descending_size_then_summed_bidirectional_score_then_lexicographic; greedy_disjoint",
+    "oversized_clique_count": 0
+  },
+  "observed_device_count": 7,
+  "pose_ids": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+  ],
+  "quality": {
+    "aggregate_cell_count": 37,
+    "dropped_weak_cell_count": 4,
+    "dropped_weak_packet_count": 8,
+    "low_coverage_devices": [
+      "ISA_PH",
+      "JAKE_PH"
+    ],
+    "per_device": {
+      "DAN_LAP": {
+        "eligible": true,
+        "packet_count": 60,
+        "retained_pose_count": 6
+      },
+      "DAN_PH": {
+        "eligible": true,
+        "packet_count": 106,
+        "retained_pose_count": 5
+      },
+      "ISA_LAP": {
+        "eligible": true,
+        "packet_count": 151,
+        "retained_pose_count": 6
+      },
+      "ISA_PH": {
+        "eligible": false,
+        "packet_count": 59,
+        "retained_pose_count": 2
+      },
+      "JAKE_IPD": {
+        "eligible": true,
+        "packet_count": 475,
+        "retained_pose_count": 6
+      },
+      "JAKE_LAP": {
+        "eligible": true,
+        "packet_count": 255,
+        "retained_pose_count": 6
+      },
+      "JAKE_PH": {
+        "eligible": false,
+        "packet_count": 56,
+        "retained_pose_count": 2
+      }
+    },
+    "per_pose_packet_counts": {
+      "P1": 82,
+      "P2": 58,
+      "P3": 199,
+      "P4": 229,
+      "P5": 195,
+      "P6": 399
+    },
+    "retained_cell_count": 33,
+    "total_rows": 1162,
+    "warnings": [
+      "Low-coverage device ISA_PH: emitted as a singleton",
+      "Low-coverage device JAKE_PH: emitted as a singleton"
+    ]
+  },
+  "receiver_ids": [
+    "RX1"
+  ],
+  "rwr_diagnostics": {
+    "isolated_devices": [],
+    "iterations_by_device": {
+      "DAN_LAP": 146,
+      "DAN_PH": 146,
+      "ISA_LAP": 146,
+      "JAKE_IPD": 146,
+      "JAKE_LAP": 146
+    },
+    "stationary_mass": {
+      "DAN_LAP": 0.9999999999999999,
+      "DAN_PH": 0.9999999999999998,
+      "ISA_LAP": 0.9999999999999997,
+      "JAKE_IPD": 0.9999999999999999,
+      "JAKE_LAP": 1.0
+    }
+  },
+  "trial_id": "u_patrol04_dec11_20261211-174423"
+}
