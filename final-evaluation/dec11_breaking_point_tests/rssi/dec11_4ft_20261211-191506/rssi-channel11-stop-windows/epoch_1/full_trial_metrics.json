@@ -1,0 +1,110 @@
+{
+  "methods": {
+    "rssi_pearson": {
+      "correct_pairs": [
+        [
+          "ISA_LAP",
+          "ISA_PH"
+        ],
+        [
+          "JAKE_LAP",
+          "JAKE_PH"
+        ]
+      ],
+      "exact_trio_recovered": false,
+      "false_pairs": [],
+      "fn": 3,
+      "fp": 0,
+      "missed_pairs": [
+        [
+          "DAN_LAP",
+          "DAN_PH"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_LAP"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_PH"
+        ]
+      ],
+      "pairwise_f1": 0.5714285714285714,
+      "precision": 1.0,
+      "recall": 0.4,
+      "reported_groups": [
+        [
+          "DAN_LAP"
+        ],
+        [
+          "DAN_PH"
+        ],
+        [
+          "ISA_LAP",
+          "ISA_PH"
+        ],
+        [
+          "JAKE_IPD"
+        ],
+        [
+          "JAKE_LAP",
+          "JAKE_PH"
+        ]
+      ],
+      "tp": 2
+    },
+    "rssi_rwr": {
+      "correct_pairs": [
+        [
+          "DAN_LAP",
+          "DAN_PH"
+        ],
+        [
+          "ISA_LAP",
+          "ISA_PH"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_LAP"
+        ]
+      ],
+      "exact_trio_recovered": false,
+      "false_pairs": [],
+      "fn": 2,
+      "fp": 0,
+      "missed_pairs": [
+        [
+          "JAKE_IPD",
+          "JAKE_PH"
+        ],
+        [
+          "JAKE_LAP",
+          "JAKE_PH"
+        ]
+      ],
+      "pairwise_f1": 0.75,
+      "precision": 1.0,
+      "recall": 0.6,
+      "reported_groups": [
+        [
+          "DAN_LAP",
+          "DAN_PH"
+        ],
+        [
+          "ISA_LAP",
+          "ISA_PH"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_LAP"
+        ],
+        [
+          "JAKE_PH"
+        ]
+      ],
+      "tp": 3
+    }
+  },
+  "trial_id": "dec11_4ft_20261211-191506",
+  "window_type": "pose"
+}

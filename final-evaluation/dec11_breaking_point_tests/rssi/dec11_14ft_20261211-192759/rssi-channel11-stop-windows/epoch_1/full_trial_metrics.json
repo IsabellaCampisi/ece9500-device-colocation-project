@@ -1,0 +1,122 @@
+{
+  "methods": {
+    "rssi_pearson": {
+      "correct_pairs": [
+        [
+          "JAKE_IPD",
+          "JAKE_PH"
+        ]
+      ],
+      "exact_trio_recovered": false,
+      "false_pairs": [
+        [
+          "DAN_PH",
+          "ISA_PH"
+        ]
+      ],
+      "fn": 4,
+      "fp": 1,
+      "missed_pairs": [
+        [
+          "DAN_LAP",
+          "DAN_PH"
+        ],
+        [
+          "ISA_LAP",
+          "ISA_PH"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_LAP"
+        ],
+        [
+          "JAKE_LAP",
+          "JAKE_PH"
+        ]
+      ],
+      "pairwise_f1": 0.2857142857142857,
+      "precision": 0.5,
+      "recall": 0.2,
+      "reported_groups": [
+        [
+          "DAN_LAP"
+        ],
+        [
+          "DAN_PH",
+          "ISA_PH"
+        ],
+        [
+          "ISA_LAP"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_PH"
+        ],
+        [
+          "JAKE_LAP"
+        ]
+      ],
+      "tp": 1
+    },
+    "rssi_rwr": {
+      "correct_pairs": [
+        [
+          "JAKE_IPD",
+          "JAKE_PH"
+        ]
+      ],
+      "exact_trio_recovered": false,
+      "false_pairs": [
+        [
+          "DAN_LAP",
+          "ISA_PH"
+        ]
+      ],
+      "fn": 4,
+      "fp": 1,
+      "missed_pairs": [
+        [
+          "DAN_LAP",
+          "DAN_PH"
+        ],
+        [
+          "ISA_LAP",
+          "ISA_PH"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_LAP"
+        ],
+        [
+          "JAKE_LAP",
+          "JAKE_PH"
+        ]
+      ],
+      "pairwise_f1": 0.2857142857142857,
+      "precision": 0.5,
+      "recall": 0.2,
+      "reported_groups": [
+        [
+          "DAN_LAP",
+          "ISA_PH"
+        ],
+        [
+          "DAN_PH"
+        ],
+        [
+          "ISA_LAP"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_PH"
+        ],
+        [
+          "JAKE_LAP"
+        ]
+      ],
+      "tp": 1
+    }
+  },
+  "trial_id": "dec11_14ft_20261211-192759",
+  "window_type": "pose"
+}

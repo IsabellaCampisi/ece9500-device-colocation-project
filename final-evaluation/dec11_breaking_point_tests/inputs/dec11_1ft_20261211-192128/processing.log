@@ -1,0 +1,123 @@
+
+$ wisniff/src/canonicalize.py /var/folders/4w/hrs87slx3p582mcl7k79__jc0000gn/T/ece-breaking-point-ps4oiua3/dec11_1ft_20261211-192128
+note: Pi clock was not NTP-synchronized; host_time_utc is approximate (alignment uses the monotonic clock and is unaffected)
+WARNING: RX1: 12698 rows had no checksum; only structural checks applied
+RX1 seg0: 12678 rows over 296 s, drift -28 ppm, latency jitter p50/p95 3.6/101.7 ms
+RX1: Uno payload minus host-mapped receiver time: median -696690 ms, spread 28 ms
+
+observations per pose x device:
+     DAN_LAP  DAN_PH  ISA_LAP  ISA_PH  JAKE_IPD  JAKE_LAP  JAKE_PH
+P1       13       3       17      12        53       186       29
+P2       16      95       34      15         4        72       11
+P3        7      84       20     496        30        86        5
+P4       11     108       30      15        42       106       12
+P5       20      44        8     352        12       115       22
+P6       24       8       26     182        49        94       18
+P7       21     307       15     143        89       102       32
+P8       13       7       17      89       130       136       32
+P9       20       6       20      27        60       122       45
+WARNING: DAN_PH has 3 packets at P1 (< 10)
+WARNING: JAKE_IPD has 4 packets at P2 (< 10)
+WARNING: DAN_LAP has 7 packets at P3 (< 10)
+WARNING: JAKE_PH has 5 packets at P3 (< 10)
+WARNING: ISA_LAP has 8 packets at P5 (< 10)
+WARNING: DAN_PH has 8 packets at P6 (< 10)
+WARNING: DAN_PH has 7 packets at P8 (< 10)
+WARNING: DAN_PH has 6 packets at P9 (< 10)
+
+12678 observations, 9 poses, 9 warnings -> /var/folders/4w/hrs87slx3p582mcl7k79__jc0000gn/T/ece-breaking-point-ps4oiua3/dec11_1ft_20261211-192128/canonical
+
+$ -m colocation.cli prepare-windows --input final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/canonical/observations.jsonl --poses final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/canonical/poses.jsonl --out final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/windows.json
+
+$ -m colocation.cli infer --input final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/canonical/observations.jsonl --window-map final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/windows.json --devices final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/canonical/devices.jsonl --config final-evaluation/dec11_breaking_point_tests/inputs/rssi-config.json --out final-evaluation/dec11_breaking_point_tests/rssi/dec11_1ft_20261211-192128/rssi-channel11-stop-windows/epoch_1/rssi
+Predicted 4 groups from 7 devices: [['DAN_LAP', 'ISA_PH'], ['DAN_PH', 'JAKE_IPD'], ['ISA_LAP', 'JAKE_LAP'], ['JAKE_PH']]
+
+$ -m colocation.cli evaluate --predictions final-evaluation/dec11_breaking_point_tests/rssi/dec11_1ft_20261211-192128/rssi-channel11-stop-windows/epoch_1/rssi/groups.json --truth final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/truth.json --out final-evaluation/dec11_breaking_point_tests/rssi/dec11_1ft_20261211-192128/rssi-channel11-stop-windows/epoch_1/evaluation.json
+Pearson baseline F1=0.286; graph F1 did not improve.
+Pairwise F1=0.000; count absolute error=1.
+
+$ -m colocation.cli infer-csi --input final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/canonical/observations.jsonl --window-map final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/windows.json --devices final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/canonical/devices.jsonl --profile final-evaluation/dec11_breaking_point_tests/inputs/csi-profile-channel11.json --config final-evaluation/dec11_breaking_point_tests/inputs/csi-config.json --out final-evaluation/dec11_breaking_point_tests/csi/dec11_1ft_20261211-192128/csi-channel11-stop-windows/epoch_1/csi
+rwr: groups=[['DAN_LAP', 'ISA_PH'], ['DAN_PH', 'JAKE_IPD'], ['ISA_LAP'], ['JAKE_LAP'], ['JAKE_PH']], abstentions=[]
+direct: groups=[['DAN_LAP'], ['DAN_PH'], ['ISA_LAP', 'JAKE_LAP'], ['ISA_PH'], ['JAKE_IPD'], ['JAKE_PH']], abstentions=[]
+
+$ -m colocation.cli evaluate-csi --predictions final-evaluation/dec11_breaking_point_tests/csi/dec11_1ft_20261211-192128/csi-channel11-stop-windows/epoch_1/csi/groups.json --truth final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/truth.json --out final-evaluation/dec11_breaking_point_tests/csi/dec11_1ft_20261211-192128/csi-channel11-stop-windows/epoch_1/evaluation_assessed_devices.json
+
+$ -m colocation.cli infer --input final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/canonical/observations.jsonl --window-map final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/windows.json --devices final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/canonical/devices.jsonl --config final-evaluation/dec11_breaking_point_tests/inputs/fusion-rssi-config.json --out final-evaluation/dec11_breaking_point_tests/fusion/dec11_1ft_20261211-192128/fusion-three-channel11-stop-windows/epoch_1/rssi
+Predicted 5 groups from 7 devices: [['DAN_LAP', 'ISA_PH'], ['DAN_PH', 'JAKE_IPD'], ['ISA_LAP'], ['JAKE_LAP'], ['JAKE_PH']]
+
+$ -m colocation.cli fuse-three --graphs final-evaluation/dec11_breaking_point_tests/fusion/dec11_1ft_20261211-192128/fusion-three-channel11-stop-windows/epoch_1/rssi/groups.json final-evaluation/dec11_breaking_point_tests/csi/dec11_1ft_20261211-192128/csi-channel11-stop-windows/epoch_1/csi/groups.json --out final-evaluation/dec11_breaking_point_tests/fusion/dec11_1ft_20261211-192128/fusion-three-channel11-stop-windows/epoch_1/fusion_three.json
+AND groups=[['DAN_LAP', 'ISA_PH'], ['DAN_PH', 'JAKE_IPD'], ['ISA_LAP'], ['JAKE_LAP'], ['JAKE_PH']], abstentions={}
+OR groups=[['DAN_PH', 'JAKE_IPD', 'JAKE_PH']], abstentions={'DAN_LAP': ['fusion_conflict'], 'ISA_LAP': ['fusion_conflict'], 'ISA_PH': ['fusion_conflict'], 'JAKE_LAP': ['fusion_conflict']}
+  Ambiguous devices ['DAN_LAP', 'ISA_LAP', 'ISA_PH', 'JAKE_LAP']: [{'devices': ['DAN_LAP', 'ISA_LAP'], 'supported_by': ['csi']}, {'devices': ['DAN_LAP', 'ISA_PH'], 'supported_by': ['rssi', 'csi']}, {'devices': ['DAN_LAP', 'JAKE_LAP'], 'supported_by': ['rssi']}, {'devices': ['ISA_LAP', 'JAKE_LAP'], 'supported_by': ['rssi']}]
+
+$ -m colocation.cli evaluate-fusion --predictions final-evaluation/dec11_breaking_point_tests/fusion/dec11_1ft_20261211-192128/fusion-three-channel11-stop-windows/epoch_1/fusion_three.json --truth final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/truth.json --out final-evaluation/dec11_breaking_point_tests/fusion/dec11_1ft_20261211-192128/fusion-three-channel11-stop-windows/epoch_1/evaluation.json
+Evaluated 1 trial(s). 1 had full labels. 1 labeled trial(s) had jointly assessed pairs.
+
+### dec11_1ft_20261211-192128 exact trio recovery (experimental)
+
+| Method | Predicted trios | True trios | Exact matches |
+|---|---|---|---|
+| RSSI | 0 | 1 | 0 |
+| CSI | 1 | 1 | 0 |
+| AND | 0 | 1 | 0 |
+| OR | 1 | 1 | 0 |
+
+### dec11_1ft_20261211-192128 (full)
+
+| Method | Stage | Predicted pairs | Decided / expected | TP | FP | FN | Precision | Recall | F1 |
+|---|---|---|---|---|---|---|---|---|---|
+| RSSI | candidate | 4 | 21/21 (100.0%) | 0 | 4 | 5 | 0.0% | 0.0% | 0.0% |
+| RSSI | final | 1 | 21/21 (100.0%) | 0 | 1 | 5 | 0.0% | 0.0% | 0.0% |
+| CSI | candidate | 5 | 21/21 (100.0%) | 1 | 4 | 4 | 20.0% | 20.0% | 20.0% |
+| CSI | final | 3 | 21/21 (100.0%) | 1 | 2 | 4 | 33.3% | 20.0% | 25.0% |
+| AND | candidate | 2 | 21/21 (100.0%) | 0 | 2 | 5 | 0.0% | 0.0% | 0.0% |
+| AND | final | 2 | 21/21 (100.0%) | 0 | 2 | 5 | 0.0% | 0.0% | 0.0% |
+| OR | candidate | 7 | 21/21 (100.0%) | 1 | 6 | 4 | 14.3% | 20.0% | 16.7% |
+| OR | final | 3 | 21/21 (100.0%) | 1 | 2 | 4 | 33.3% | 20.0% | 25.0% |
+
+OR-only candidates by the other signal's decision
+
+| Other decision | Added pairs | Correct | False |
+|---|---|---|---|
+| no | 5 | 1 | 4 |
+| unknown | 0 | 0 | 0 |
+
+OR withheld 4 candidate pair(s) due to overlap. Of those, 0 were true and 4 were false.
+
+### dec11_1ft_20261211-192128 (common)
+
+| Method | Stage | Predicted pairs | Decided / expected | TP | FP | FN | Precision | Recall | F1 |
+|---|---|---|---|---|---|---|---|---|---|
+| RSSI | candidate | 4 | 21/21 (100.0%) | 0 | 4 | 5 | 0.0% | 0.0% | 0.0% |
+| RSSI | final | 1 | 21/21 (100.0%) | 0 | 1 | 5 | 0.0% | 0.0% | 0.0% |
+| CSI | candidate | 5 | 21/21 (100.0%) | 1 | 4 | 4 | 20.0% | 20.0% | 20.0% |
+| CSI | final | 3 | 21/21 (100.0%) | 1 | 2 | 4 | 33.3% | 20.0% | 25.0% |
+| AND | candidate | 2 | 21/21 (100.0%) | 0 | 2 | 5 | 0.0% | 0.0% | 0.0% |
+| AND | final | 2 | 21/21 (100.0%) | 0 | 2 | 5 | 0.0% | 0.0% | 0.0% |
+| OR | candidate | 7 | 21/21 (100.0%) | 1 | 6 | 4 | 14.3% | 20.0% | 16.7% |
+| OR | final | 3 | 21/21 (100.0%) | 1 | 2 | 4 | 33.3% | 20.0% | 25.0% |
+
+OR-only candidates by the other signal's decision
+
+| Other decision | Added pairs | Correct | False |
+|---|---|---|---|
+| no | 5 | 1 | 4 |
+| unknown | 0 | 0 | 0 |
+
+OR withheld 4 candidate pair(s) due to overlap. Of those, 0 were true and 4 were false.
+
+| Method | Devices withheld / manifest | Reasons (device counts) |
+|---|---|---|
+| RSSI | 4/7 | fusion_conflict (4) |
+| CSI | 3/7 | fusion_conflict (3) |
+| AND | 0/7 | None |
+| OR | 4/7 | fusion_conflict (4) |
+
+### Pooled final groups (full trials)
+
+| Method | TP | FP | FN | F1 |
+|---|---|---|---|---|
+| RSSI | 0 | 1 | 5 | 0.0% |
+| CSI | 1 | 2 | 4 | 25.0% |
+| AND | 0 | 2 | 5 | 0.0% |
+| OR | 1 | 2 | 4 | 25.0% |

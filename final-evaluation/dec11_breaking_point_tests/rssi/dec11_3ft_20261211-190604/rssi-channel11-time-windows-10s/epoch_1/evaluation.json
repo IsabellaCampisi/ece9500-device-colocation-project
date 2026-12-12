@@ -1,0 +1,28 @@
+{
+  "count_absolute_error": 1,
+  "device_count": 7,
+  "empty_pair_convention": "precision=1 only if both pair sets empty; recall=1 if truth pairs empty",
+  "false_negative_pairs": 4,
+  "false_positive_pairs": 2,
+  "graph_improved_pairwise_f1": true,
+  "graph_minus_baseline_pairwise_f1": 0.25,
+  "pairwise_f1": 0.25,
+  "pairwise_precision": 0.3333333333333333,
+  "pairwise_recall": 0.2,
+  "pearson_baseline": {
+    "count_absolute_error": 2,
+    "device_count": 7,
+    "empty_pair_convention": "precision=1 only if both pair sets empty; recall=1 if truth pairs empty",
+    "false_negative_pairs": 5,
+    "false_positive_pairs": 2,
+    "pairwise_f1": 0.0,
+    "pairwise_precision": 0.0,
+    "pairwise_recall": 0.0,
+    "predicted_group_count": 5,
+    "true_group_count": 3,
+    "true_positive_pairs": 0
+  },
+  "predicted_group_count": 4,
+  "true_group_count": 3,
+  "true_positive_pairs": 1
+}

@@ -1,0 +1,127 @@
+{
+  "config": {
+    "min_packets": 3,
+    "min_shared": 3,
+    "min_windows": 3,
+    "restart_probability": 0.15,
+    "thresholds": [
+      0.75,
+      1.25
+    ],
+    "tie_tolerance": 1e-09
+  },
+  "device_mapping": {
+    "DAN_LAP": null,
+    "DAN_PH": null,
+    "ISA_LAP": null,
+    "ISA_PH": null,
+    "JAKE_IPD": null,
+    "JAKE_LAP": null,
+    "JAKE_PH": null
+  },
+  "devices": [
+    "DAN_LAP",
+    "DAN_PH",
+    "ISA_LAP",
+    "ISA_PH",
+    "JAKE_IPD",
+    "JAKE_LAP",
+    "JAKE_PH"
+  ],
+  "excluded_by_window": 8562,
+  "input": "final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/canonical/observations.jsonl",
+  "modality": "csi",
+  "packet_count": 12678,
+  "profile": {
+    "channel": 11,
+    "layout": "wisniff-52-neg26-pos26-no-dc",
+    "provenance": "Channel 11 verified in all five December 11 captures. Reuses the project 52-subcarrier layout."
+  },
+  "receiver_id": "RX1",
+  "recording_sha256": "cbe0875ba6d47d372b012437262c237c080397436f34f79e03227f9cc72af6bd",
+  "rejected_csi": {},
+  "trial_id": "dec11_1ft_20261211-192128",
+  "usable_windows": {
+    "DAN_LAP": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+    ],
+    "DAN_PH": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+    ],
+    "ISA_LAP": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+    ],
+    "ISA_PH": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+    ],
+    "JAKE_IPD": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+    ],
+    "JAKE_LAP": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+    ],
+    "JAKE_PH": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+    ]
+  },
+  "width_ms": null,
+  "window_map": "final-evaluation/dec11_breaking_point_tests/inputs/dec11_1ft_20261211-192128/windows.json",
+  "window_map_sha256": "4a26e127269ec085552d150fecac924acf3528de3baaa91cb28bee7bf09abde4",
+  "window_type": "pose"
+}

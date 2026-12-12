@@ -1,0 +1,96 @@
+{
+  "methods": {
+    "and": {
+      "correct_pairs": [],
+      "exact_trio_recovered": false,
+      "false_pairs": [],
+      "fn": 5,
+      "fp": 0,
+      "missed_pairs": [
+        [
+          "DAN_LAP",
+          "DAN_PH"
+        ],
+        [
+          "ISA_LAP",
+          "ISA_PH"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_LAP"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_PH"
+        ],
+        [
+          "JAKE_LAP",
+          "JAKE_PH"
+        ]
+      ],
+      "pairwise_f1": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "reported_groups": [
+        [
+          "DAN_LAP"
+        ],
+        [
+          "DAN_PH"
+        ],
+        [
+          "ISA_LAP"
+        ],
+        [
+          "ISA_PH"
+        ],
+        [
+          "JAKE_IPD"
+        ],
+        [
+          "JAKE_LAP"
+        ],
+        [
+          "JAKE_PH"
+        ]
+      ],
+      "tp": 0
+    },
+    "or": {
+      "correct_pairs": [],
+      "exact_trio_recovered": false,
+      "false_pairs": [],
+      "fn": 5,
+      "fp": 0,
+      "missed_pairs": [
+        [
+          "DAN_LAP",
+          "DAN_PH"
+        ],
+        [
+          "ISA_LAP",
+          "ISA_PH"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_LAP"
+        ],
+        [
+          "JAKE_IPD",
+          "JAKE_PH"
+        ],
+        [
+          "JAKE_LAP",
+          "JAKE_PH"
+        ]
+      ],
+      "pairwise_f1": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "reported_groups": [],
+      "tp": 0
+    }
+  },
+  "trial_id": "dec11_14ft_20261211-192759",
+  "window_type": "pose"
+}

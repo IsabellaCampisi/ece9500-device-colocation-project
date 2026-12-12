@@ -1,0 +1,1428 @@
+{
+  "device_mapping": {
+    "DAN_LAP": null,
+    "DAN_PH": null,
+    "ISA_LAP": null,
+    "ISA_PH": null,
+    "JAKE_IPD": null,
+    "JAKE_LAP": null,
+    "JAKE_PH": null
+  },
+  "methods": {
+    "direct": {
+      "abstentions": [],
+      "candidate_counts": {
+        "DAN_LAP": 6,
+        "DAN_PH": 6,
+        "ISA_LAP": 6,
+        "ISA_PH": 6,
+        "JAKE_IPD": 6,
+        "JAKE_LAP": 6,
+        "JAKE_PH": 6
+      },
+      "groups": [
+        [
+          "DAN_LAP",
+          "ISA_LAP"
+        ],
+        [
+          "DAN_PH"
+        ],
+        [
+          "ISA_PH",
+          "JAKE_IPD"
+        ],
+        [
+          "JAKE_LAP"
+        ],
+        [
+          "JAKE_PH"
+        ]
+      ],
+      "nominations": {
+        "DAN_LAP": "ISA_LAP",
+        "DAN_PH": "DAN_LAP",
+        "ISA_LAP": "DAN_LAP",
+        "ISA_PH": "JAKE_IPD",
+        "JAKE_IPD": "ISA_PH",
+        "JAKE_LAP": "DAN_LAP",
+        "JAKE_PH": "JAKE_IPD"
+      },
+      "pair_evidence": [
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            3,
+            1
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.8111048417370892,
+            0.8111048417370892
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "yes",
+          "devices": [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            1,
+            1
+          ],
+          "reasons": [
+            "mutual_nomination"
+          ],
+          "scores": [
+            0.8271628119189824,
+            0.8271628119189824
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_LAP",
+            "ISA_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            6,
+            3
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7405599482421764,
+            0.7405599482421764
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_LAP",
+            "JAKE_IPD"
+          ],
+          "eligible": true,
+          "ranks": [
+            5,
+            3
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7795109262812041,
+            0.7795109262812041
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_LAP",
+            "JAKE_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            2,
+            1
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.8208403068357178,
+            0.8208403068357178
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_LAP",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            4,
+            3
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7905182222285407,
+            0.7905182222285407
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_PH",
+            "ISA_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            3,
+            3
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7771560992826214,
+            0.7771560992826214
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_PH",
+            "ISA_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            6,
+            6
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.6655594564377839,
+            0.6655594564377839
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_PH",
+            "JAKE_IPD"
+          ],
+          "eligible": true,
+          "ranks": [
+            5,
+            6
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7241513422139005,
+            0.7241513422139005
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_PH",
+            "JAKE_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            2,
+            2
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7845163900738009,
+            0.7845163900738009
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_PH",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            4,
+            6
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7338621526936823,
+            0.7338621526936823
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            6,
+            4
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7361187515095269,
+            0.7361187515095269
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_LAP",
+            "JAKE_IPD"
+          ],
+          "eligible": true,
+          "ranks": [
+            5,
+            5
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7529736183809822,
+            0.7529736183809822
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_LAP",
+            "JAKE_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            4,
+            4
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.773125642234363,
+            0.773125642234363
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_LAP",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            2,
+            4
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7817837237641571,
+            0.7817837237641571
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "yes",
+          "devices": [
+            "ISA_PH",
+            "JAKE_IPD"
+          ],
+          "eligible": true,
+          "ranks": [
+            1,
+            1
+          ],
+          "reasons": [
+            "mutual_nomination"
+          ],
+          "scores": [
+            0.8541623921402942,
+            0.8541623921402942
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_PH",
+            "JAKE_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            5,
+            6
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7310626935574747,
+            0.7310626935574747
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_PH",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            2,
+            2
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7949827114401704,
+            0.7949827114401704
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            4,
+            3
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.776252796763414,
+            0.776252796763414
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            2,
+            1
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.8130157255686293,
+            0.8130157255686293
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            5,
+            5
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.7663728665954574,
+            0.7663728665954574
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        }
+      ],
+      "status": {
+        "DAN_LAP": "paired",
+        "DAN_PH": "unmatched",
+        "ISA_LAP": "paired",
+        "ISA_PH": "paired",
+        "JAKE_IPD": "paired",
+        "JAKE_LAP": "unmatched",
+        "JAKE_PH": "unmatched"
+      },
+      "tied_candidates": {
+        "DAN_LAP": [],
+        "DAN_PH": [],
+        "ISA_LAP": [],
+        "ISA_PH": [],
+        "JAKE_IPD": [],
+        "JAKE_LAP": [],
+        "JAKE_PH": []
+      }
+    },
+    "rwr": {
+      "abstentions": [],
+      "candidate_counts": {
+        "DAN_LAP": 2,
+        "DAN_PH": 2,
+        "ISA_LAP": 2,
+        "ISA_PH": 3,
+        "JAKE_IPD": 3,
+        "JAKE_LAP": 3,
+        "JAKE_PH": 3
+      },
+      "groups": [
+        [
+          "DAN_LAP"
+        ],
+        [
+          "DAN_PH"
+        ],
+        [
+          "ISA_LAP"
+        ],
+        [
+          "ISA_PH",
+          "JAKE_IPD"
+        ],
+        [
+          "JAKE_LAP",
+          "JAKE_PH"
+        ]
+      ],
+      "nominations": {
+        "DAN_LAP": "DAN_PH",
+        "DAN_PH": null,
+        "ISA_LAP": "DAN_PH",
+        "ISA_PH": "JAKE_IPD",
+        "JAKE_IPD": "ISA_PH",
+        "JAKE_LAP": "JAKE_PH",
+        "JAKE_PH": "JAKE_LAP"
+      },
+      "pair_evidence": [
+        {
+          "decision": "unknown",
+          "devices": [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            1,
+            1
+          ],
+          "reasons": [
+            "tied_best_score"
+          ],
+          "scores": [
+            0.06452549204237654,
+            0.06452549204237651
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            2,
+            2
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.010118213354276614,
+            0.010118213354276614
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_LAP",
+            "ISA_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_LAP",
+            "JAKE_IPD"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_LAP",
+            "JAKE_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_LAP",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "unknown",
+          "devices": [
+            "DAN_PH",
+            "ISA_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            1,
+            1
+          ],
+          "reasons": [
+            "tied_best_score"
+          ],
+          "scores": [
+            0.06452549204237651,
+            0.06452549204237651
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_PH",
+            "ISA_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_PH",
+            "JAKE_IPD"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_PH",
+            "JAKE_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "DAN_PH",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_LAP",
+            "JAKE_IPD"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_LAP",
+            "JAKE_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_LAP",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            null,
+            null
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "yes",
+          "devices": [
+            "ISA_PH",
+            "JAKE_IPD"
+          ],
+          "eligible": true,
+          "ranks": [
+            1,
+            1
+          ],
+          "reasons": [
+            "mutual_nomination"
+          ],
+          "scores": [
+            0.10991144000550251,
+            0.10991144000550251
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_PH",
+            "JAKE_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            2,
+            2
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.052431642991880745,
+            0.05243164299188075
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "ISA_PH",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            3,
+            2
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.014995294239205354,
+            0.014995294239205361
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000048",
+            "TW00000049"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          "eligible": true,
+          "ranks": [
+            2,
+            3
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.01586674851142042,
+            0.015866748511420416
+          ],
+          "shared_windows": [
+            "TW00000044",
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "no",
+          "devices": [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            3,
+            3
+          ],
+          "reasons": [
+            "matching_rule_declined"
+          ],
+          "scores": [
+            0.004537842972624667,
+            0.004537842972624668
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        },
+        {
+          "decision": "yes",
+          "devices": [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ],
+          "eligible": true,
+          "ranks": [
+            1,
+            1
+          ],
+          "reasons": [
+            "mutual_nomination"
+          ],
+          "scores": [
+            0.10502345600807514,
+            0.10502345600807518
+          ],
+          "shared_windows": [
+            "TW00000045",
+            "TW00000046",
+            "TW00000047",
+            "TW00000048",
+            "TW00000049",
+            "TW00000050"
+          ]
+        }
+      ],
+      "status": {
+        "DAN_LAP": "unmatched",
+        "DAN_PH": "ambiguous",
+        "ISA_LAP": "unmatched",
+        "ISA_PH": "paired",
+        "JAKE_IPD": "paired",
+        "JAKE_LAP": "paired",
+        "JAKE_PH": "paired"
+      },
+      "tied_candidates": {
+        "DAN_LAP": [],
+        "DAN_PH": [
+          "DAN_LAP",
+          "ISA_LAP"
+        ],
+        "ISA_LAP": [],
+        "ISA_PH": [],
+        "JAKE_IPD": [],
+        "JAKE_LAP": [],
+        "JAKE_PH": []
+      }
+    }
+  },
+  "modality": "csi",
+  "packet_counts": {
+    "DAN_LAP": {
+      "TW00000044": 22,
+      "TW00000045": 23,
+      "TW00000046": 26,
+      "TW00000047": 25,
+      "TW00000048": 26,
+      "TW00000049": 19,
+      "TW00000050": 17
+    },
+    "DAN_PH": {
+      "TW00000044": 35,
+      "TW00000045": 88,
+      "TW00000046": 33,
+      "TW00000047": 22,
+      "TW00000048": 20,
+      "TW00000049": 6,
+      "TW00000050": 8
+    },
+    "ISA_LAP": {
+      "TW00000044": 13,
+      "TW00000045": 19,
+      "TW00000046": 14,
+      "TW00000047": 11,
+      "TW00000048": 14,
+      "TW00000049": 11,
+      "TW00000050": 7
+    },
+    "ISA_PH": {
+      "TW00000044": 12,
+      "TW00000045": 48,
+      "TW00000046": 18,
+      "TW00000047": 2,
+      "TW00000048": 8,
+      "TW00000049": 6,
+      "TW00000050": 0
+    },
+    "JAKE_IPD": {
+      "TW00000044": 70,
+      "TW00000045": 15,
+      "TW00000046": 106,
+      "TW00000047": 127,
+      "TW00000048": 94,
+      "TW00000049": 179,
+      "TW00000050": 54
+    },
+    "JAKE_LAP": {
+      "TW00000044": 64,
+      "TW00000045": 83,
+      "TW00000046": 98,
+      "TW00000047": 79,
+      "TW00000048": 84,
+      "TW00000049": 88,
+      "TW00000050": 59
+    },
+    "JAKE_PH": {
+      "TW00000044": 0,
+      "TW00000045": 73,
+      "TW00000046": 42,
+      "TW00000047": 132,
+      "TW00000048": 45,
+      "TW00000049": 43,
+      "TW00000050": 24
+    }
+  },
+  "receiver_id": "RX1",
+  "recording_sha256": "6aad9218b76c5b3978453c2fbf331156321aab1131a90c04c8bc52cc5800a0b5",
+  "settings": {
+    "config": {
+      "min_packets": 3,
+      "min_shared": 3,
+      "min_windows": 3,
+      "restart_probability": 0.15,
+      "thresholds": [
+        0.75,
+        1.25
+      ],
+      "tie_tolerance": 1e-09
+    },
+    "profile": {
+      "channel": 11,
+      "layout": "wisniff-52-neg26-pos26-no-dc",
+      "provenance": "Channel 11 verified in all five December 11 captures. Reuses the project 52-subcarrier layout."
+    }
+  },
+  "trial_id": "dec11_3ft_20261211-190604",
+  "usable_windows": {
+    "DAN_LAP": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ],
+    "DAN_PH": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ],
+    "ISA_LAP": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ],
+    "ISA_PH": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000048",
+      "TW00000049"
+    ],
+    "JAKE_IPD": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ],
+    "JAKE_LAP": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ],
+    "JAKE_PH": [
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ]
+  },
+  "width_ms": 10000,
+  "window_map_sha256": "752f50c06e30a86b820847ff0ccf970e908290f10d877c49ea79bcc0d652ced9",
+  "window_type": "time"
+}

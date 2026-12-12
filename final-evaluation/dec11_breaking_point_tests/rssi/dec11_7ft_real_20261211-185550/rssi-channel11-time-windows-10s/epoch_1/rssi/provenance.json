@@ -1,0 +1,7 @@
+{
+  "devices_file": "final-evaluation/dec11_breaking_point_tests/inputs/dec11_7ft_real_20261211-185550/canonical/devices.jsonl",
+  "input_file": "final-evaluation/dec11_breaking_point_tests/inputs/dec11_7ft_real_20261211-185550/canonical/observations.jsonl",
+  "recording_sha256": "36a5da72dcc7b3d09c47dc1a887b49122fbbe9cdf28c17c52d9b4dcf4e28fdad",
+  "window_map_sha256": "d34489ebf24e9657370695185ffbde384ff2d25e6e924e37ba7a835a9133a27b",
+  "window_type": "time"
+}

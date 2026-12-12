@@ -1,0 +1,77 @@
+{
+  "baseline_groups": [
+    [
+      "DAN_LAP",
+      "ISA_LAP"
+    ],
+    [
+      "DAN_PH"
+    ],
+    [
+      "ISA_PH",
+      "JAKE_IPD"
+    ],
+    [
+      "JAKE_LAP"
+    ],
+    [
+      "JAKE_PH"
+    ]
+  ],
+  "groups": [
+    [
+      "DAN_LAP",
+      "ISA_LAP"
+    ],
+    [
+      "DAN_PH",
+      "ISA_PH"
+    ],
+    [
+      "JAKE_IPD",
+      "JAKE_LAP"
+    ],
+    [
+      "JAKE_PH"
+    ]
+  ],
+  "metadata": {
+    "candidate_clique_count": 6,
+    "candidate_lists": {
+      "DAN_LAP": [
+        "ISA_LAP",
+        "ISA_PH"
+      ],
+      "DAN_PH": [
+        "ISA_PH",
+        "JAKE_LAP"
+      ],
+      "ISA_LAP": [
+        "DAN_LAP",
+        "ISA_PH"
+      ],
+      "ISA_PH": [
+        "DAN_PH",
+        "ISA_LAP"
+      ],
+      "JAKE_IPD": [
+        "JAKE_LAP",
+        "JAKE_PH"
+      ],
+      "JAKE_LAP": [
+        "JAKE_IPD",
+        "DAN_PH"
+      ],
+      "JAKE_PH": [
+        "JAKE_IPD",
+        "DAN_PH"
+      ]
+    },
+    "max_devices_per_group": 3,
+    "min_directional_similarity": 0.0,
+    "overlap_conflict_count": 3,
+    "overlap_policy": "descending_size_then_summed_bidirectional_score_then_lexicographic; greedy_disjoint",
+    "oversized_clique_count": 0
+  },
+  "trial_id": "dec11_3ft_20261211-190604"
+}

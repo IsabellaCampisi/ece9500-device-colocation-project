@@ -1,0 +1,43 @@
+{
+  "methods": {
+    "direct": {
+      "assessed": 7,
+      "excluded": [],
+      "fraction_assessed": 1.0,
+      "metrics": {
+        "count_absolute_error": 2,
+        "device_count": 7,
+        "empty_pair_convention": "precision=1 only if both pair sets empty; recall=1 if truth pairs empty",
+        "false_negative_pairs": 5,
+        "false_positive_pairs": 2,
+        "pairwise_f1": 0.0,
+        "pairwise_precision": 0.0,
+        "pairwise_recall": 0.0,
+        "predicted_group_count": 5,
+        "true_group_count": 3,
+        "true_positive_pairs": 0
+      },
+      "total": 7
+    },
+    "rwr": {
+      "assessed": 7,
+      "excluded": [],
+      "fraction_assessed": 1.0,
+      "metrics": {
+        "count_absolute_error": 2,
+        "device_count": 7,
+        "empty_pair_convention": "precision=1 only if both pair sets empty; recall=1 if truth pairs empty",
+        "false_negative_pairs": 4,
+        "false_positive_pairs": 1,
+        "pairwise_f1": 0.28571428571428575,
+        "pairwise_precision": 0.5,
+        "pairwise_recall": 0.2,
+        "predicted_group_count": 5,
+        "true_group_count": 3,
+        "true_positive_pairs": 1
+      },
+      "total": 7
+    }
+  },
+  "trial_id": "dec11_3ft_20261211-190604"
+}

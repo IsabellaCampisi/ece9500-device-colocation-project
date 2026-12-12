@@ -1,0 +1,436 @@
+{
+  "labeled_trials": 1,
+  "labeled_trials_with_common_pairs": 1,
+  "paired_final_differences": {
+    "dec11_1ft_20261211-192128": {
+      "fn": -1,
+      "fp": 0,
+      "pairwise_f1": 0.25,
+      "tp": 1
+    }
+  },
+  "pooled_final_full": {
+    "and": {
+      "fn": 5,
+      "fp": 2,
+      "pairwise_f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    },
+    "csi": {
+      "fn": 4,
+      "fp": 2,
+      "pairwise_f1": 0.25,
+      "precision": 0.3333333333333333,
+      "recall": 0.2,
+      "tp": 1
+    },
+    "or": {
+      "fn": 4,
+      "fp": 2,
+      "pairwise_f1": 0.25,
+      "precision": 0.3333333333333333,
+      "recall": 0.2,
+      "tp": 1
+    },
+    "or_minus_and": {
+      "fn": -1,
+      "fp": 0,
+      "pairwise_f1": 0.25,
+      "tp": 1
+    },
+    "rssi": {
+      "fn": 5,
+      "fp": 1,
+      "pairwise_f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0
+    }
+  },
+  "pooling_reason": null,
+  "trial_count": 1,
+  "trials": {
+    "dec11_1ft_20261211-192128": {
+      "decision_counts": {
+        "no": {
+          "no": 14,
+          "unknown": 0,
+          "yes": 3
+        },
+        "unknown": {
+          "no": 0,
+          "unknown": 0,
+          "yes": 0
+        },
+        "yes": {
+          "no": 2,
+          "unknown": 0,
+          "yes": 2
+        }
+      },
+      "device_abstentions": {
+        "and": {
+          "by_reason": {},
+          "count": 0,
+          "devices": 7,
+          "fraction": 0.0
+        },
+        "csi": {
+          "by_reason": {
+            "fusion_conflict": 3
+          },
+          "count": 3,
+          "devices": 7,
+          "fraction": 0.42857142857142855
+        },
+        "or": {
+          "by_reason": {
+            "fusion_conflict": 4
+          },
+          "count": 4,
+          "devices": 7,
+          "fraction": 0.5714285714285714
+        },
+        "rssi": {
+          "by_reason": {
+            "fusion_conflict": 4
+          },
+          "count": 4,
+          "devices": 7,
+          "fraction": 0.5714285714285714
+        }
+      },
+      "exact_trios": {
+        "and": {
+          "predicted": 0,
+          "recovered": 0,
+          "true": 1
+        },
+        "csi": {
+          "predicted": 1,
+          "recovered": 0,
+          "true": 1
+        },
+        "or": {
+          "predicted": 1,
+          "recovered": 0,
+          "true": 1
+        },
+        "rssi": {
+          "predicted": 0,
+          "recovered": 0,
+          "true": 1
+        }
+      },
+      "has_truth": true,
+      "policy": {
+        "group_policy": "complete_connected_components",
+        "max_devices_per_group": 3,
+        "max_nominations_per_device": 2,
+        "name": "fusion-three",
+        "rank_after_coverage_gate": true,
+        "tie_policy": "withhold_block_at_nomination_cutoff",
+        "version": 1
+      },
+      "trial_id": "dec11_1ft_20261211-192128",
+      "views": {
+        "common": {
+          "and": {
+            "candidate": {
+              "fn": 5,
+              "fp": 2,
+              "pairwise_f1": 0.0,
+              "precision": 0.0,
+              "predicted_pairs": 2,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "conflict_loss": {
+              "correct": 0,
+              "incorrect": 0,
+              "total": 0
+            },
+            "decision_coverage": {
+              "assessed": 21,
+              "expected": 21,
+              "fraction": 1.0
+            },
+            "final": {
+              "fn": 5,
+              "fp": 2,
+              "pairwise_f1": 0.0,
+              "precision": 0.0,
+              "predicted_pairs": 2,
+              "recall": 0.0,
+              "tp": 0
+            }
+          },
+          "csi": {
+            "candidate": {
+              "fn": 4,
+              "fp": 4,
+              "pairwise_f1": 0.2,
+              "precision": 0.2,
+              "predicted_pairs": 5,
+              "recall": 0.2,
+              "tp": 1
+            },
+            "conflict_loss": {
+              "correct": 0,
+              "incorrect": 2,
+              "total": 2
+            },
+            "decision_coverage": {
+              "assessed": 21,
+              "expected": 21,
+              "fraction": 1.0
+            },
+            "final": {
+              "fn": 4,
+              "fp": 2,
+              "pairwise_f1": 0.25,
+              "precision": 0.3333333333333333,
+              "predicted_pairs": 3,
+              "recall": 0.2,
+              "tp": 1
+            }
+          },
+          "or": {
+            "candidate": {
+              "fn": 4,
+              "fp": 6,
+              "pairwise_f1": 0.16666666666666666,
+              "precision": 0.14285714285714285,
+              "predicted_pairs": 7,
+              "recall": 0.2,
+              "tp": 1
+            },
+            "conflict_loss": {
+              "correct": 0,
+              "incorrect": 4,
+              "total": 4
+            },
+            "decision_coverage": {
+              "assessed": 21,
+              "expected": 21,
+              "fraction": 1.0
+            },
+            "final": {
+              "fn": 4,
+              "fp": 2,
+              "pairwise_f1": 0.25,
+              "precision": 0.3333333333333333,
+              "predicted_pairs": 3,
+              "recall": 0.2,
+              "tp": 1
+            }
+          },
+          "or_minus_and": {
+            "by_other_decision": {
+              "no": {
+                "correct": 1,
+                "incorrect": 4,
+                "total": 5
+              },
+              "unknown": {
+                "correct": 0,
+                "incorrect": 0,
+                "total": 0
+              }
+            },
+            "candidate_added": {
+              "correct": 1,
+              "incorrect": 4,
+              "total": 5
+            },
+            "final_difference": {
+              "fn": -1,
+              "fp": 0,
+              "pairwise_f1": 0.25,
+              "tp": 1
+            }
+          },
+          "rssi": {
+            "candidate": {
+              "fn": 5,
+              "fp": 4,
+              "pairwise_f1": 0.0,
+              "precision": 0.0,
+              "predicted_pairs": 4,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "conflict_loss": {
+              "correct": 0,
+              "incorrect": 3,
+              "total": 3
+            },
+            "decision_coverage": {
+              "assessed": 21,
+              "expected": 21,
+              "fraction": 1.0
+            },
+            "final": {
+              "fn": 5,
+              "fp": 1,
+              "pairwise_f1": 0.0,
+              "precision": 0.0,
+              "predicted_pairs": 1,
+              "recall": 0.0,
+              "tp": 0
+            }
+          }
+        },
+        "full": {
+          "and": {
+            "candidate": {
+              "fn": 5,
+              "fp": 2,
+              "pairwise_f1": 0.0,
+              "precision": 0.0,
+              "predicted_pairs": 2,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "conflict_loss": {
+              "correct": 0,
+              "incorrect": 0,
+              "total": 0
+            },
+            "decision_coverage": {
+              "assessed": 21,
+              "expected": 21,
+              "fraction": 1.0
+            },
+            "final": {
+              "fn": 5,
+              "fp": 2,
+              "pairwise_f1": 0.0,
+              "precision": 0.0,
+              "predicted_pairs": 2,
+              "recall": 0.0,
+              "tp": 0
+            }
+          },
+          "csi": {
+            "candidate": {
+              "fn": 4,
+              "fp": 4,
+              "pairwise_f1": 0.2,
+              "precision": 0.2,
+              "predicted_pairs": 5,
+              "recall": 0.2,
+              "tp": 1
+            },
+            "conflict_loss": {
+              "correct": 0,
+              "incorrect": 2,
+              "total": 2
+            },
+            "decision_coverage": {
+              "assessed": 21,
+              "expected": 21,
+              "fraction": 1.0
+            },
+            "final": {
+              "fn": 4,
+              "fp": 2,
+              "pairwise_f1": 0.25,
+              "precision": 0.3333333333333333,
+              "predicted_pairs": 3,
+              "recall": 0.2,
+              "tp": 1
+            }
+          },
+          "or": {
+            "candidate": {
+              "fn": 4,
+              "fp": 6,
+              "pairwise_f1": 0.16666666666666666,
+              "precision": 0.14285714285714285,
+              "predicted_pairs": 7,
+              "recall": 0.2,
+              "tp": 1
+            },
+            "conflict_loss": {
+              "correct": 0,
+              "incorrect": 4,
+              "total": 4
+            },
+            "decision_coverage": {
+              "assessed": 21,
+              "expected": 21,
+              "fraction": 1.0
+            },
+            "final": {
+              "fn": 4,
+              "fp": 2,
+              "pairwise_f1": 0.25,
+              "precision": 0.3333333333333333,
+              "predicted_pairs": 3,
+              "recall": 0.2,
+              "tp": 1
+            }
+          },
+          "or_minus_and": {
+            "by_other_decision": {
+              "no": {
+                "correct": 1,
+                "incorrect": 4,
+                "total": 5
+              },
+              "unknown": {
+                "correct": 0,
+                "incorrect": 0,
+                "total": 0
+              }
+            },
+            "candidate_added": {
+              "correct": 1,
+              "incorrect": 4,
+              "total": 5
+            },
+            "final_difference": {
+              "fn": -1,
+              "fp": 0,
+              "pairwise_f1": 0.25,
+              "tp": 1
+            }
+          },
+          "rssi": {
+            "candidate": {
+              "fn": 5,
+              "fp": 4,
+              "pairwise_f1": 0.0,
+              "precision": 0.0,
+              "predicted_pairs": 4,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "conflict_loss": {
+              "correct": 0,
+              "incorrect": 3,
+              "total": 3
+            },
+            "decision_coverage": {
+              "assessed": 21,
+              "expected": 21,
+              "fraction": 1.0
+            },
+            "final": {
+              "fn": 5,
+              "fp": 1,
+              "pairwise_f1": 0.0,
+              "precision": 0.0,
+              "predicted_pairs": 1,
+              "recall": 0.0,
+              "tp": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

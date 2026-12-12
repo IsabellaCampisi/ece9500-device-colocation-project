@@ -1,0 +1,110 @@
+{
+  "config": {
+    "min_packets": 3,
+    "min_shared": 3,
+    "min_windows": 3,
+    "restart_probability": 0.15,
+    "thresholds": [
+      0.75,
+      1.25
+    ],
+    "tie_tolerance": 1e-09
+  },
+  "device_mapping": {
+    "DAN_LAP": null,
+    "DAN_PH": null,
+    "ISA_LAP": null,
+    "ISA_PH": null,
+    "JAKE_IPD": null,
+    "JAKE_LAP": null,
+    "JAKE_PH": null
+  },
+  "devices": [
+    "DAN_LAP",
+    "DAN_PH",
+    "ISA_LAP",
+    "ISA_PH",
+    "JAKE_IPD",
+    "JAKE_LAP",
+    "JAKE_PH"
+  ],
+  "excluded_by_window": 0,
+  "input": "final-evaluation/dec11_breaking_point_tests/inputs/dec11_3ft_20261211-190604/canonical/observations.jsonl",
+  "modality": "csi",
+  "packet_count": 2112,
+  "profile": {
+    "channel": 11,
+    "layout": "wisniff-52-neg26-pos26-no-dc",
+    "provenance": "Channel 11 verified in all five December 11 captures. Reuses the project 52-subcarrier layout."
+  },
+  "receiver_id": "RX1",
+  "recording_sha256": "6aad9218b76c5b3978453c2fbf331156321aab1131a90c04c8bc52cc5800a0b5",
+  "rejected_csi": {},
+  "trial_id": "dec11_3ft_20261211-190604",
+  "usable_windows": {
+    "DAN_LAP": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ],
+    "DAN_PH": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ],
+    "ISA_LAP": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ],
+    "ISA_PH": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000048",
+      "TW00000049"
+    ],
+    "JAKE_IPD": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ],
+    "JAKE_LAP": [
+      "TW00000044",
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ],
+    "JAKE_PH": [
+      "TW00000045",
+      "TW00000046",
+      "TW00000047",
+      "TW00000048",
+      "TW00000049",
+      "TW00000050"
+    ]
+  },
+  "width_ms": 10000,
+  "window_map": "final-evaluation/dec11_breaking_point_tests/inputs/dec11_3ft_20261211-190604/windows.json",
+  "window_map_sha256": "752f50c06e30a86b820847ff0ccf970e908290f10d877c49ea79bcc0d652ced9",
+  "window_type": "time"
+}

@@ -1,0 +1,159 @@
+{
+  "baseline": {
+    "groups": [
+      [
+        "DAN_LAP"
+      ],
+      [
+        "DAN_PH",
+        "ISA_PH"
+      ],
+      [
+        "ISA_LAP"
+      ],
+      [
+        "JAKE_IPD",
+        "JAKE_PH"
+      ],
+      [
+        "JAKE_LAP"
+      ]
+    ],
+    "max_devices_per_group": 2,
+    "method": "pearson"
+  },
+  "device_count": 7,
+  "eligible_device_count": 7,
+  "grouping": {
+    "candidate_clique_count": 5,
+    "candidate_lists": {
+      "DAN_LAP": [
+        "ISA_PH",
+        "JAKE_IPD"
+      ],
+      "DAN_PH": [
+        "JAKE_IPD",
+        "JAKE_PH"
+      ],
+      "ISA_LAP": [
+        "ISA_PH",
+        "JAKE_LAP"
+      ],
+      "ISA_PH": [
+        "DAN_LAP",
+        "ISA_LAP"
+      ],
+      "JAKE_IPD": [
+        "JAKE_PH",
+        "DAN_PH"
+      ],
+      "JAKE_LAP": [
+        "JAKE_PH",
+        "ISA_PH"
+      ],
+      "JAKE_PH": [
+        "JAKE_IPD",
+        "JAKE_LAP"
+      ]
+    },
+    "max_devices_per_group": 3,
+    "min_directional_similarity": 0.0,
+    "overlap_conflict_count": 3,
+    "overlap_policy": "descending_size_then_summed_bidirectional_score_then_lexicographic; greedy_disjoint",
+    "oversized_clique_count": 0
+  },
+  "observed_device_count": 7,
+  "pose_ids": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9"
+  ],
+  "quality": {
+    "aggregate_cell_count": 62,
+    "dropped_weak_cell_count": 3,
+    "dropped_weak_packet_count": 6,
+    "low_coverage_devices": [],
+    "per_device": {
+      "DAN_LAP": {
+        "eligible": true,
+        "packet_count": 152,
+        "retained_pose_count": 9
+      },
+      "DAN_PH": {
+        "eligible": true,
+        "packet_count": 441,
+        "retained_pose_count": 7
+      },
+      "ISA_LAP": {
+        "eligible": true,
+        "packet_count": 228,
+        "retained_pose_count": 9
+      },
+      "ISA_PH": {
+        "eligible": true,
+        "packet_count": 283,
+        "retained_pose_count": 7
+      },
+      "JAKE_IPD": {
+        "eligible": true,
+        "packet_count": 514,
+        "retained_pose_count": 9
+      },
+      "JAKE_LAP": {
+        "eligible": true,
+        "packet_count": 940,
+        "retained_pose_count": 9
+      },
+      "JAKE_PH": {
+        "eligible": true,
+        "packet_count": 429,
+        "retained_pose_count": 9
+      }
+    },
+    "per_pose_packet_counts": {
+      "P1": 255,
+      "P2": 626,
+      "P3": 326,
+      "P4": 314,
+      "P5": 217,
+      "P6": 286,
+      "P7": 242,
+      "P8": 457,
+      "P9": 264
+    },
+    "retained_cell_count": 59,
+    "total_rows": 2987,
+    "warnings": []
+  },
+  "receiver_ids": [
+    "RX1"
+  ],
+  "rwr_diagnostics": {
+    "isolated_devices": [],
+    "iterations_by_device": {
+      "DAN_LAP": 146,
+      "DAN_PH": 146,
+      "ISA_LAP": 146,
+      "ISA_PH": 146,
+      "JAKE_IPD": 146,
+      "JAKE_LAP": 146,
+      "JAKE_PH": 146
+    },
+    "stationary_mass": {
+      "DAN_LAP": 0.9999999999999998,
+      "DAN_PH": 1.0,
+      "ISA_LAP": 0.9999999999999998,
+      "ISA_PH": 1.0,
+      "JAKE_IPD": 1.0,
+      "JAKE_LAP": 0.9999999999999998,
+      "JAKE_PH": 0.9999999999999999
+    }
+  },
+  "trial_id": "dec11_14ft_20261211-192759"
+}

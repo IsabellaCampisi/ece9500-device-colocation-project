@@ -1,0 +1,1863 @@
+{
+  "dec11_14ft_20261211-192759": {
+    "csi_eligible_pairs": 21,
+    "csi_usable_windows_by_device": {
+      "DAN_LAP": 9,
+      "DAN_PH": 7,
+      "ISA_LAP": 9,
+      "ISA_PH": 7,
+      "JAKE_IPD": 9,
+      "JAKE_LAP": 9,
+      "JAKE_PH": 9
+    },
+    "fusion_candidates": {
+      "and": {
+        "all": 0,
+        "conflict_sizes": [],
+        "correct": 0,
+        "withheld": 0
+      },
+      "or": {
+        "all": 10,
+        "conflict_sizes": [
+          7
+        ],
+        "correct": 4,
+        "withheld": 7
+      }
+    },
+    "methods": {
+      "and": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [],
+        "fn": 5,
+        "fp": 0,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD"
+          ],
+          [
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 0
+      },
+      "csi_direct": {
+        "correct_pairs": [
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ]
+        ],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ]
+        ],
+        "fn": 4,
+        "fp": 1,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.2857142857142857,
+        "precision": 0.5,
+        "recall": 0.2,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 1
+      },
+      "csi_rwr": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          [
+            "DAN_PH",
+            "JAKE_PH"
+          ],
+          [
+            "ISA_PH",
+            "JAKE_IPD"
+          ]
+        ],
+        "fn": 5,
+        "fp": 3,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          [
+            "DAN_PH",
+            "JAKE_PH"
+          ],
+          [
+            "ISA_PH",
+            "JAKE_IPD"
+          ],
+          [
+            "JAKE_LAP"
+          ]
+        ],
+        "tp": 0
+      },
+      "or": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [],
+        "fn": 5,
+        "fp": 0,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "reported_groups": [],
+        "tp": 0
+      },
+      "rssi_pearson": {
+        "correct_pairs": [
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ]
+        ],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_PH",
+            "ISA_PH"
+          ]
+        ],
+        "fn": 4,
+        "fp": 1,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.2857142857142857,
+        "precision": 0.5,
+        "recall": 0.2,
+        "reported_groups": [
+          [
+            "DAN_LAP"
+          ],
+          [
+            "DAN_PH",
+            "ISA_PH"
+          ],
+          [
+            "ISA_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP"
+          ]
+        ],
+        "tp": 1
+      },
+      "rssi_rwr": {
+        "correct_pairs": [
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ]
+        ],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "ISA_PH"
+          ]
+        ],
+        "fn": 4,
+        "fp": 1,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.2857142857142857,
+        "precision": 0.5,
+        "recall": 0.2,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "ISA_PH"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP"
+          ]
+        ],
+        "tp": 1
+      }
+    },
+    "packets_in_windows": 2987,
+    "rssi_usable_windows_by_device": {
+      "DAN_LAP": 9,
+      "DAN_PH": 7,
+      "ISA_LAP": 9,
+      "ISA_PH": 7,
+      "JAKE_IPD": 9,
+      "JAKE_LAP": 9,
+      "JAKE_PH": 9
+    },
+    "trial": "dec11_14ft_20261211-192759",
+    "window_count": 9,
+    "window_type": "pose"
+  },
+  "dec11_1ft_20261211-192128": {
+    "csi_eligible_pairs": 21,
+    "csi_usable_windows_by_device": {
+      "DAN_LAP": 9,
+      "DAN_PH": 9,
+      "ISA_LAP": 9,
+      "ISA_PH": 9,
+      "JAKE_IPD": 9,
+      "JAKE_LAP": 9,
+      "JAKE_PH": 9
+    },
+    "fusion_candidates": {
+      "and": {
+        "all": 2,
+        "conflict_sizes": [],
+        "correct": 0,
+        "withheld": 0
+      },
+      "or": {
+        "all": 7,
+        "conflict_sizes": [
+          4
+        ],
+        "correct": 1,
+        "withheld": 4
+      }
+    },
+    "methods": {
+      "and": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "ISA_PH"
+          ],
+          [
+            "DAN_PH",
+            "JAKE_IPD"
+          ]
+        ],
+        "fn": 5,
+        "fp": 2,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "ISA_PH"
+          ],
+          [
+            "DAN_PH",
+            "JAKE_IPD"
+          ],
+          [
+            "ISA_LAP"
+          ],
+          [
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 0
+      },
+      "csi_direct": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "ISA_LAP",
+            "JAKE_LAP"
+          ]
+        ],
+        "fn": 5,
+        "fp": 1,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "JAKE_LAP"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 0
+      },
+      "csi_rwr": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "ISA_PH"
+          ],
+          [
+            "DAN_PH",
+            "JAKE_IPD"
+          ]
+        ],
+        "fn": 5,
+        "fp": 2,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "ISA_PH"
+          ],
+          [
+            "DAN_PH",
+            "JAKE_IPD"
+          ],
+          [
+            "ISA_LAP"
+          ],
+          [
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 0
+      },
+      "or": {
+        "correct_pairs": [
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ]
+        ],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_PH",
+            "JAKE_IPD"
+          ],
+          [
+            "DAN_PH",
+            "JAKE_PH"
+          ]
+        ],
+        "fn": 4,
+        "fp": 2,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.25,
+        "precision": 0.3333333333333333,
+        "recall": 0.2,
+        "reported_groups": [
+          [
+            "DAN_PH",
+            "JAKE_IPD",
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 1
+      },
+      "rssi_pearson": {
+        "correct_pairs": [
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "JAKE_IPD"
+          ]
+        ],
+        "fn": 4,
+        "fp": 1,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.2857142857142857,
+        "precision": 0.5,
+        "recall": 0.2,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "JAKE_IPD"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 1
+      },
+      "rssi_rwr": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "ISA_PH"
+          ],
+          [
+            "DAN_PH",
+            "JAKE_IPD"
+          ],
+          [
+            "ISA_LAP",
+            "JAKE_LAP"
+          ]
+        ],
+        "fn": 5,
+        "fp": 3,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "ISA_PH"
+          ],
+          [
+            "DAN_PH",
+            "JAKE_IPD"
+          ],
+          [
+            "ISA_LAP",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 0
+      }
+    },
+    "packets_in_windows": 4116,
+    "rssi_usable_windows_by_device": {
+      "DAN_LAP": 9,
+      "DAN_PH": 9,
+      "ISA_LAP": 9,
+      "ISA_PH": 9,
+      "JAKE_IPD": 9,
+      "JAKE_LAP": 9,
+      "JAKE_PH": 9
+    },
+    "trial": "dec11_1ft_20261211-192128",
+    "window_count": 9,
+    "window_type": "pose"
+  },
+  "dec11_3ft_20261211-190604": {
+    "csi_eligible_pairs": 21,
+    "csi_usable_windows_by_device": {
+      "DAN_LAP": 7,
+      "DAN_PH": 7,
+      "ISA_LAP": 7,
+      "ISA_PH": 5,
+      "JAKE_IPD": 7,
+      "JAKE_LAP": 7,
+      "JAKE_PH": 6
+    },
+    "fusion_candidates": {
+      "and": {
+        "all": 1,
+        "conflict_sizes": [],
+        "correct": 0,
+        "withheld": 0
+      },
+      "or": {
+        "all": 11,
+        "conflict_sizes": [
+          7
+        ],
+        "correct": 5,
+        "withheld": 7
+      }
+    },
+    "methods": {
+      "and": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ]
+        ],
+        "fn": 5,
+        "fp": 1,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD"
+          ],
+          [
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 0
+      },
+      "csi_direct": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          [
+            "ISA_PH",
+            "JAKE_IPD"
+          ]
+        ],
+        "fn": 5,
+        "fp": 2,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_PH",
+            "JAKE_IPD"
+          ],
+          [
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 0
+      },
+      "csi_rwr": {
+        "correct_pairs": [
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "ISA_PH",
+            "JAKE_IPD"
+          ]
+        ],
+        "fn": 4,
+        "fp": 1,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.2857142857142857,
+        "precision": 0.5,
+        "recall": 0.2,
+        "reported_groups": [
+          [
+            "DAN_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP"
+          ],
+          [
+            "ISA_PH",
+            "JAKE_IPD"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 1
+      },
+      "or": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [],
+        "fn": 5,
+        "fp": 0,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "reported_groups": [],
+        "tp": 0
+      },
+      "rssi_pearson": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          [
+            "ISA_PH",
+            "JAKE_IPD"
+          ]
+        ],
+        "fn": 5,
+        "fp": 2,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_PH",
+            "JAKE_IPD"
+          ],
+          [
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 0
+      },
+      "rssi_rwr": {
+        "correct_pairs": [
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ]
+        ],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          [
+            "DAN_PH",
+            "ISA_PH"
+          ]
+        ],
+        "fn": 4,
+        "fp": 2,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.25,
+        "precision": 0.3333333333333333,
+        "recall": 0.2,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "ISA_LAP"
+          ],
+          [
+            "DAN_PH",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 1
+      }
+    },
+    "packets_in_windows": 2112,
+    "rssi_usable_windows_by_device": {
+      "DAN_LAP": 7,
+      "DAN_PH": 7,
+      "ISA_LAP": 7,
+      "ISA_PH": 5,
+      "JAKE_IPD": 7,
+      "JAKE_LAP": 7,
+      "JAKE_PH": 6
+    },
+    "trial": "dec11_3ft_20261211-190604",
+    "window_count": 7,
+    "window_type": "time"
+  },
+  "dec11_4ft_20261211-191506": {
+    "csi_eligible_pairs": 21,
+    "csi_usable_windows_by_device": {
+      "DAN_LAP": 9,
+      "DAN_PH": 9,
+      "ISA_LAP": 9,
+      "ISA_PH": 9,
+      "JAKE_IPD": 9,
+      "JAKE_LAP": 9,
+      "JAKE_PH": 8
+    },
+    "fusion_candidates": {
+      "and": {
+        "all": 0,
+        "conflict_sizes": [],
+        "correct": 0,
+        "withheld": 2
+      },
+      "or": {
+        "all": 8,
+        "conflict_sizes": [
+          7
+        ],
+        "correct": 4,
+        "withheld": 7
+      }
+    },
+    "methods": {
+      "and": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [],
+        "fn": 5,
+        "fp": 0,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_LAP"
+          ]
+        ],
+        "tp": 0
+      },
+      "csi_direct": {
+        "correct_pairs": [
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "JAKE_IPD"
+          ]
+        ],
+        "fn": 4,
+        "fp": 1,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.2857142857142857,
+        "precision": 0.5,
+        "recall": 0.2,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "JAKE_IPD"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 1
+      },
+      "csi_rwr": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_PH",
+            "JAKE_LAP"
+          ],
+          [
+            "ISA_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "fn": 5,
+        "fp": 2,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP"
+          ],
+          [
+            "DAN_PH",
+            "JAKE_LAP"
+          ],
+          [
+            "ISA_LAP",
+            "JAKE_PH"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD"
+          ]
+        ],
+        "tp": 0
+      },
+      "or": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [],
+        "fn": 5,
+        "fp": 0,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "reported_groups": [],
+        "tp": 0
+      },
+      "rssi_pearson": {
+        "correct_pairs": [
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "exact_trio_recovered": false,
+        "false_pairs": [],
+        "fn": 3,
+        "fp": 0,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.5714285714285714,
+        "precision": 1.0,
+        "recall": 0.4,
+        "reported_groups": [
+          [
+            "DAN_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 2
+      },
+      "rssi_rwr": {
+        "correct_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ]
+        ],
+        "exact_trio_recovered": false,
+        "false_pairs": [],
+        "fn": 2,
+        "fp": 0,
+        "missed_pairs": [
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.75,
+        "precision": 1.0,
+        "recall": 0.6,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 3
+      }
+    },
+    "packets_in_windows": 3661,
+    "rssi_usable_windows_by_device": {
+      "DAN_LAP": 9,
+      "DAN_PH": 9,
+      "ISA_LAP": 9,
+      "ISA_PH": 9,
+      "JAKE_IPD": 9,
+      "JAKE_LAP": 9,
+      "JAKE_PH": 8
+    },
+    "trial": "dec11_4ft_20261211-191506",
+    "window_count": 9,
+    "window_type": "pose"
+  },
+  "dec11_7ft_real_20261211-185550": {
+    "csi_eligible_pairs": 21,
+    "csi_usable_windows_by_device": {
+      "DAN_LAP": 16,
+      "DAN_PH": 15,
+      "ISA_LAP": 17,
+      "ISA_PH": 17,
+      "JAKE_IPD": 13,
+      "JAKE_LAP": 14,
+      "JAKE_PH": 17
+    },
+    "fusion_candidates": {
+      "and": {
+        "all": 0,
+        "conflict_sizes": [],
+        "correct": 0,
+        "withheld": 0
+      },
+      "or": {
+        "all": 9,
+        "conflict_sizes": [
+          7
+        ],
+        "correct": 1,
+        "withheld": 7
+      }
+    },
+    "methods": {
+      "and": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [],
+        "fn": 5,
+        "fp": 0,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD"
+          ],
+          [
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 0
+      },
+      "csi_direct": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "ISA_PH",
+            "JAKE_LAP"
+          ]
+        ],
+        "fn": 5,
+        "fp": 1,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP"
+          ],
+          [
+            "ISA_PH",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 0
+      },
+      "csi_rwr": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_LAP",
+            "JAKE_LAP"
+          ],
+          [
+            "ISA_LAP",
+            "JAKE_IPD"
+          ]
+        ],
+        "fn": 5,
+        "fp": 2,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "JAKE_LAP"
+          ],
+          [
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "JAKE_IPD"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_PH"
+          ]
+        ],
+        "tp": 0
+      },
+      "or": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [],
+        "fn": 5,
+        "fp": 0,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "reported_groups": [],
+        "tp": 0
+      },
+      "rssi_pearson": {
+        "correct_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ]
+        ],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "ISA_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "fn": 3,
+        "fp": 1,
+        "missed_pairs": [
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.5,
+        "precision": 0.6666666666666666,
+        "recall": 0.4,
+        "reported_groups": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "JAKE_PH"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ]
+        ],
+        "tp": 2
+      },
+      "rssi_rwr": {
+        "correct_pairs": [],
+        "exact_trio_recovered": false,
+        "false_pairs": [
+          [
+            "DAN_PH",
+            "JAKE_IPD"
+          ],
+          [
+            "ISA_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "fn": 5,
+        "fp": 2,
+        "missed_pairs": [
+          [
+            "DAN_LAP",
+            "DAN_PH"
+          ],
+          [
+            "ISA_LAP",
+            "ISA_PH"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_LAP"
+          ],
+          [
+            "JAKE_IPD",
+            "JAKE_PH"
+          ],
+          [
+            "JAKE_LAP",
+            "JAKE_PH"
+          ]
+        ],
+        "pairwise_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "reported_groups": [
+          [
+            "DAN_LAP"
+          ],
+          [
+            "DAN_PH",
+            "JAKE_IPD"
+          ],
+          [
+            "ISA_LAP",
+            "JAKE_PH"
+          ],
+          [
+            "ISA_PH"
+          ],
+          [
+            "JAKE_LAP"
+          ]
+        ],
+        "tp": 0
+      }
+    },
+    "packets_in_windows": 10201,
+    "rssi_usable_windows_by_device": {
+      "DAN_LAP": 16,
+      "DAN_PH": 15,
+      "ISA_LAP": 17,
+      "ISA_PH": 17,
+      "JAKE_IPD": 13,
+      "JAKE_LAP": 14,
+      "JAKE_PH": 17
+    },
+    "trial": "dec11_7ft_real_20261211-185550",
+    "window_count": 17,
+    "window_type": "time"
+  }
+}
