@@ -1,0 +1,338 @@
+[
+  {
+    "csi_packets": 9,
+    "device": "DAN_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 9,
+    "window": "P1"
+  },
+  {
+    "csi_packets": 6,
+    "device": "DAN_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 6,
+    "window": "P2"
+  },
+  {
+    "csi_packets": 11,
+    "device": "DAN_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 11,
+    "window": "P3"
+  },
+  {
+    "csi_packets": 14,
+    "device": "DAN_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 14,
+    "window": "P4"
+  },
+  {
+    "csi_packets": 11,
+    "device": "DAN_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 11,
+    "window": "P5"
+  },
+  {
+    "csi_packets": 9,
+    "device": "DAN_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 9,
+    "window": "P6"
+  },
+  {
+    "csi_packets": 6,
+    "device": "DAN_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 6,
+    "window": "P1"
+  },
+  {
+    "csi_packets": 9,
+    "device": "DAN_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 9,
+    "window": "P2"
+  },
+  {
+    "csi_packets": 0,
+    "device": "DAN_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 0,
+    "window": "P3"
+  },
+  {
+    "csi_packets": 37,
+    "device": "DAN_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 37,
+    "window": "P4"
+  },
+  {
+    "csi_packets": 15,
+    "device": "DAN_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 15,
+    "window": "P5"
+  },
+  {
+    "csi_packets": 39,
+    "device": "DAN_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 39,
+    "window": "P6"
+  },
+  {
+    "csi_packets": 8,
+    "device": "ISA_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 8,
+    "window": "P1"
+  },
+  {
+    "csi_packets": 11,
+    "device": "ISA_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 11,
+    "window": "P2"
+  },
+  {
+    "csi_packets": 14,
+    "device": "ISA_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 14,
+    "window": "P3"
+  },
+  {
+    "csi_packets": 8,
+    "device": "ISA_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 8,
+    "window": "P4"
+  },
+  {
+    "csi_packets": 8,
+    "device": "ISA_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 8,
+    "window": "P5"
+  },
+  {
+    "csi_packets": 102,
+    "device": "ISA_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 102,
+    "window": "P6"
+  },
+  {
+    "csi_packets": 0,
+    "device": "ISA_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 0,
+    "window": "P1"
+  },
+  {
+    "csi_packets": 0,
+    "device": "ISA_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 0,
+    "window": "P2"
+  },
+  {
+    "csi_packets": 0,
+    "device": "ISA_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 0,
+    "window": "P3"
+  },
+  {
+    "csi_packets": 40,
+    "device": "ISA_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 40,
+    "window": "P4"
+  },
+  {
+    "csi_packets": 0,
+    "device": "ISA_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 0,
+    "window": "P5"
+  },
+  {
+    "csi_packets": 19,
+    "device": "ISA_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 19,
+    "window": "P6"
+  },
+  {
+    "csi_packets": 23,
+    "device": "JAKE_IPD",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 23,
+    "window": "P1"
+  },
+  {
+    "csi_packets": 16,
+    "device": "JAKE_IPD",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 16,
+    "window": "P2"
+  },
+  {
+    "csi_packets": 154,
+    "device": "JAKE_IPD",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 154,
+    "window": "P3"
+  },
+  {
+    "csi_packets": 86,
+    "device": "JAKE_IPD",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 86,
+    "window": "P4"
+  },
+  {
+    "csi_packets": 81,
+    "device": "JAKE_IPD",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 81,
+    "window": "P5"
+  },
+  {
+    "csi_packets": 115,
+    "device": "JAKE_IPD",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 115,
+    "window": "P6"
+  },
+  {
+    "csi_packets": 34,
+    "device": "JAKE_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 34,
+    "window": "P1"
+  },
+  {
+    "csi_packets": 14,
+    "device": "JAKE_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 14,
+    "window": "P2"
+  },
+  {
+    "csi_packets": 18,
+    "device": "JAKE_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 18,
+    "window": "P3"
+  },
+  {
+    "csi_packets": 42,
+    "device": "JAKE_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 42,
+    "window": "P4"
+  },
+  {
+    "csi_packets": 63,
+    "device": "JAKE_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 63,
+    "window": "P5"
+  },
+  {
+    "csi_packets": 84,
+    "device": "JAKE_LAP",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 84,
+    "window": "P6"
+  },
+  {
+    "csi_packets": 2,
+    "device": "JAKE_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 2,
+    "window": "P1"
+  },
+  {
+    "csi_packets": 2,
+    "device": "JAKE_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 2,
+    "window": "P2"
+  },
+  {
+    "csi_packets": 2,
+    "device": "JAKE_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 2,
+    "window": "P3"
+  },
+  {
+    "csi_packets": 2,
+    "device": "JAKE_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 2,
+    "window": "P4"
+  },
+  {
+    "csi_packets": 17,
+    "device": "JAKE_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 17,
+    "window": "P5"
+  },
+  {
+    "csi_packets": 31,
+    "device": "JAKE_PH",
+    "invalid_csi": 0,
+    "missing_csi": 0,
+    "rssi_packets": 31,
+    "window": "P6"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "devices_file": "wisniff/src/trials/u_patrol04_dec11_20261211-174423/canonical/devices.jsonl",
+  "input_file": "wisniff/src/trials/u_patrol04_dec11_20261211-174423/canonical/observations.jsonl",
+  "recording_sha256": "fc9fff2ba92be5c7afda9c8fbebc01be505ccdb6e874dfbaad9ff781d40b5020",
+  "window_map_sha256": "6bf045dbc6ed904c54704c5c2bbb5995bff068c79f02724fdcea1a2d2f9e3176",
+  "window_type": "pose"
+}

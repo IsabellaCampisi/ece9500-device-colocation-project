@@ -1,0 +1,97 @@
+{
+  "config": {
+    "min_packets": 3,
+    "min_shared": 3,
+    "min_windows": 3,
+    "restart_probability": 0.15,
+    "thresholds": [
+      0.75,
+      1.25
+    ],
+    "tie_tolerance": 1e-09
+  },
+  "device_mapping": {
+    "DAN_LAP": null,
+    "DAN_PH": null,
+    "ISA_LAP": null,
+    "ISA_PH": null,
+    "JAKE_IPD": null,
+    "JAKE_LAP": null,
+    "JAKE_PH": null
+  },
+  "devices": [
+    "DAN_LAP",
+    "DAN_PH",
+    "ISA_LAP",
+    "ISA_PH",
+    "JAKE_IPD",
+    "JAKE_LAP",
+    "JAKE_PH"
+  ],
+  "excluded_by_window": 6100,
+  "input": "wisniff/src/trials/u_patrol04_dec11_20261211-174423/canonical/observations.jsonl",
+  "modality": "csi",
+  "packet_count": 7262,
+  "profile": {
+    "channel": 11,
+    "layout": "wisniff-52-neg26-pos26-no-dc",
+    "provenance": "Canonical observations for u_patrol04_dec11_20261211-174423 report channel 11. Reuses the project\u2019s 52-subcarrier layout."
+  },
+  "receiver_id": "RX1",
+  "recording_sha256": "fc9fff2ba92be5c7afda9c8fbebc01be505ccdb6e874dfbaad9ff781d40b5020",
+  "rejected_csi": {},
+  "trial_id": "u_patrol04_dec11_20261211-174423",
+  "usable_windows": {
+    "DAN_LAP": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "DAN_PH": [
+      "P1",
+      "P2",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "ISA_LAP": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "ISA_PH": [
+      "P4",
+      "P6"
+    ],
+    "JAKE_IPD": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "JAKE_LAP": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "JAKE_PH": [
+      "P5",
+      "P6"
+    ]
+  },
+  "width_ms": null,
+  "window_map": "final-evaluation/u_patrol04_dec11/csi/u_patrol04_dec11_20261211-174423/csi-channel11-replay/epoch_1/windows.json",
+  "window_map_sha256": "6bf045dbc6ed904c54704c5c2bbb5995bff068c79f02724fdcea1a2d2f9e3176",
+  "window_type": "pose"
+}

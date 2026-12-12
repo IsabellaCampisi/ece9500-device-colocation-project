@@ -1,0 +1,37 @@
+[
+  {
+    "trial_id": "u_patrol04_dec11_20261211-174423",
+    "device_id": "DAN_LAP",
+    "group_id": "danielle"
+  },
+  {
+    "trial_id": "u_patrol04_dec11_20261211-174423",
+    "device_id": "DAN_PH",
+    "group_id": "danielle"
+  },
+  {
+    "trial_id": "u_patrol04_dec11_20261211-174423",
+    "device_id": "ISA_LAP",
+    "group_id": "isabella"
+  },
+  {
+    "trial_id": "u_patrol04_dec11_20261211-174423",
+    "device_id": "ISA_PH",
+    "group_id": "isabella"
+  },
+  {
+    "trial_id": "u_patrol04_dec11_20261211-174423",
+    "device_id": "JAKE_IPD",
+    "group_id": "jake"
+  },
+  {
+    "trial_id": "u_patrol04_dec11_20261211-174423",
+    "device_id": "JAKE_LAP",
+    "group_id": "jake"
+  },
+  {
+    "trial_id": "u_patrol04_dec11_20261211-174423",
+    "device_id": "JAKE_PH",
+    "group_id": "jake"
+  }
+]

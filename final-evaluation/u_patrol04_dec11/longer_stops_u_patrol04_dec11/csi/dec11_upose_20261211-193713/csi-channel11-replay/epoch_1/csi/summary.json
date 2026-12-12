@@ -1,0 +1,106 @@
+{
+  "config": {
+    "min_packets": 3,
+    "min_shared": 3,
+    "min_windows": 3,
+    "restart_probability": 0.15,
+    "thresholds": [
+      0.75,
+      1.25
+    ],
+    "tie_tolerance": 1e-09
+  },
+  "device_mapping": {
+    "DAN_LAP": null,
+    "DAN_PH": null,
+    "ISA_LAP": null,
+    "ISA_PH": null,
+    "JAKE_IPD": null,
+    "JAKE_LAP": null,
+    "JAKE_PH": null
+  },
+  "devices": [
+    "DAN_LAP",
+    "DAN_PH",
+    "ISA_LAP",
+    "ISA_PH",
+    "JAKE_IPD",
+    "JAKE_LAP",
+    "JAKE_PH"
+  ],
+  "excluded_by_window": 7639,
+  "input": "wisniff/src/trials/dec11_upose_20261211-193713/canonical/observations.jsonl",
+  "modality": "csi",
+  "packet_count": 11610,
+  "profile": {
+    "channel": 11,
+    "layout": "wisniff-52-neg26-pos26-no-dc",
+    "provenance": "Canonical dec11_upose_20261211-193713 recording uses channel 11. Reuses the project 52-subcarrier layout."
+  },
+  "receiver_id": "RX1",
+  "recording_sha256": "9e9828a60d0cf978712b78ed2af82b22a5fbeec57c662f69fe9e3c6cfb443e5a",
+  "rejected_csi": {},
+  "trial_id": "dec11_upose_20261211-193713",
+  "usable_windows": {
+    "DAN_LAP": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "DAN_PH": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "ISA_LAP": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "ISA_PH": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "JAKE_IPD": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "JAKE_LAP": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "JAKE_PH": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ]
+  },
+  "width_ms": null,
+  "window_map": "final-evaluation/u_patrol04_dec11/longer_stops_u_patrol04_dec11/csi/dec11_upose_20261211-193713/csi-channel11-replay/epoch_1/windows.json",
+  "window_map_sha256": "1d5273d3a73cb3f054991306689c8174b64a9d543b92ab9e4a62007bfdc25c3e",
+  "window_type": "pose"
+}

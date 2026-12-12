@@ -1,5 +1,13 @@
 # Findings and Analysis
 
+## Start here for analysis agents
+
+Start with the original 17:44 patrol, then compare the two-packet RSSI replay and the channel-11 CSI and fusion replays below. Use the full-trial scores for cross-method comparisons. The CSI evaluation JSON also has an assessed-device score, which can omit true pairs involving withheld phones.
+
+- Keep the packet threshold per stop, usable stops per device, shared stops per pair, and maximum group size distinct.
+- The two-stop CSI comparisons include four December 7 recordings as a separate check. Keep the settings and populations explicit when citing a score.
+- For the later 19:37 patrol, use the separate [longer-stop follow-up guide](longer_stops_u_patrol04_dec11/Findings-and-Analysis.md). Its verified coverage comparison can be used independently of any accuracy claim.
+
 This document summarizes the labeled December 11 patrol recording and its RSSI, CSI, and fusion replays. It also records the CSI stop-coverage sensitivity check on the four labeled December 7 recordings.
 
 **Main findings.** The December 11 capture contained CSI on channel 11. Once the profile matched, CSI ran successfully. For RSSI, Pearson with two packets per stop and K=3 reached F1 **0.889** on this recording. Lowering the CSI shared-stop requirement to two admitted more pairs but reduced accuracy here and left the December 7 results unchanged.
